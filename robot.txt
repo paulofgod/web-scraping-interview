@@ -1,3 +1,4 @@
 https://www.foodcity.com/product//0008730056010 was the working link instead of "https://www.foodcity.com/p/3085/Noxzema-Deep-Original-Classic-Clean-Cleansing-Cream--12-oz",
 was logged out of the meeting due to network causing a the other two links not to be scraped, i could not see the link as i coud no longer access the teams chat.
+missing requirements are due to the fact that those fields did not exist.
 thank you very much!!!
